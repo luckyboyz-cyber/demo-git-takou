@@ -1,0 +1,2 @@
+Ligne 1 : initialisation du depot TP 05
+Ligne 2 : depot local avant liaison distante
